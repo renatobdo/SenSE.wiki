@@ -1,8 +1,5 @@
 Welcome to the SenSE wiki!
 
-
-Welcome to the SenSE wiki!
-
 1) Comandos para execução via linha de comando:
 
 java -jar SenSE.jar -sensor 1000 -rep 1 -time 1800 -h tcp://177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
@@ -22,5 +19,7 @@ Comando para publicar no mosquitto na mão: mosquitto_pub -h 177.104.61.126 -t a
 Comando para publicar no mosquitto da máquina virtual: mosquitto_sub -t '#' -h 35.239.76.179
 
 Comando para publicar no mosquitto da máquina local: mosquitto_sub -t '#'
+mosquitto_sub -t '#' -h 177.104.61.126
+
 
 Comando para parar o mosquitto: sudo service mosquitto stop sudo systemctl stop mosquitto.service service mosquitto status apt remove mosquitto nmap localhost
