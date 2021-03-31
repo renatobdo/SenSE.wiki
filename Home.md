@@ -4,6 +4,8 @@ Welcome to the SenSE wiki!
 
 java -jar SenSE.jar -sensor 1000 -rep 1 -time 1800 -h tcp://177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
 
+java -jar SenSE.jar -sensor 500 -rep 1 -time 1800 -h tcp://35.239.76.179:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac ce8ec93bdcac09ed -devAddress 00fb0bc1
+
 **Com arquivo imput.csv na máquina virtual do google:**
 
 java -jar SenSE.jar -sensor 1000 -rep 1 -time 9300 -h tcp://177.104.61.126 -sensorType lora -filename input.csv -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
