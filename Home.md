@@ -5,7 +5,7 @@ Welcome to the SenSE wiki!
 
 1) Comandos para execução via linha de comando:
 
-java -jar SenSE.jar -sensor 1000 -rep 1 -time 1800 -h **tcp://**177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
+java -jar SenSE.jar -sensor 1000 -rep 1 -time 1800 -h tcp://177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
 
 Com arquivo imput.csv na máquina virtual do google:
 
