@@ -30,3 +30,10 @@ sudo systemctl stop mosquitto.service
 service mosquitto status 
 apt remove mosquitto 
 nmap localhost
+
+**Comando para parar os serviços no docker:**
+dentro da pasta /home/dnredson/loracmov digitar o comando docker-compose stop
+depois para subir os serviços digitar docker-compose up -d
+
+**Executando o sense com 3 sensores:**
+java -jar SenSE.jar -sensor 3 -rep 1 -time 1800 -h tcp://35.202.161.93:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558c47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
