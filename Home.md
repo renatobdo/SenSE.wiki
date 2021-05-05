@@ -40,3 +40,6 @@ java -jar SenSE.jar -sensor 3 -rep 1 -time 1800 -h tcp://35.202.161.93:1883 -sen
 
 **Periodicidade com o parâmetro -p e 6 sensores**
 java -jar SenSE.jar -sensor 6 -rep 1 -time 180 -p 20 -h tcp://177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
+
+**Periodicidade com o parâmetro -p e 50 sensores**
+java -jar SenSE.jar -sensor 50 -rep 1 -time 180 p 20 -h tcp://177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
