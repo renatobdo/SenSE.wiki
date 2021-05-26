@@ -43,3 +43,6 @@ java -jar SenSE.jar -sensor 6 -rep 1 -time 180 -p 20 -h tcp://177.104.61.126:188
 
 **Periodicidade com o parâmetro -p e 50 sensores**
 java -jar SenSE.jar -sensor 50 -rep 1 -time 180 p 20 -h tcp://177.104.61.126:1883 -sensorType lora -temp -netkey 9c698235533b8865900aee3558dfc47b -appkey b73485bb9c5e29a2c8b6a330f0bf2ed3 -mac 000000ffff001000 -devAddress 00fb0bc1
+
+Mensagem que é publicada pelo SenSE e passa pelo ChirpStack
+{"applicationID":"5","applicationName":"mestrado_simulacao","deviceName":"DHT11","devEUI":"221597e4529df57d","rxInfo":[{"gatewayID":"000000ffff001000","name":"ExpGW","rssi":-57,"loRaSNR":7,"location":{"latitude":0,"longitude":0,"altitude":0}}],"txInfo":{"frequency":915000000,"dr":5},"adr":false,"fCnt":0,"fPort":1,"data":"dHN8MTYyMjA2NDUzMjYxMA=="}
